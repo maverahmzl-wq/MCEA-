@@ -41,6 +41,8 @@ then the main window opens.
 5. Click **Open Project Folder**, then open that folder in IntelliJ
    IDEA and choose **Open Project**.
 
+   or Start main.exe/mcea.exe
+
 Your last used settings are remembered automatically and restored the
 next time you launch MCEA.
 
