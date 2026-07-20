@@ -29,6 +29,8 @@ python main.py
 A splash screen appears first while MCEA loads its internal templates,
 then the main window opens.
 
+   or Start main.exe/mcea.exe
+
 ## Using MCEA
 
 1. Fill in the **Project** section (plugin name, package name, main
@@ -40,8 +42,6 @@ then the main window opens.
 4. Click **Generate Project**.
 5. Click **Open Project Folder**, then open that folder in IntelliJ
    IDEA and choose **Open Project**.
-
-   or Start main.exe/mcea.exe
 
 Your last used settings are remembered automatically and restored the
 next time you launch MCEA.
