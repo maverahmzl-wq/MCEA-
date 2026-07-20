@@ -5,7 +5,7 @@ plugins. It does **not** compile plugins — it generates a complete,
 ready-to-open Mode Frame, so all you have to do is click
 **Open Project** in IntelliJ and start coding(or Other coding Programs).
 
-## Requirements
+## Requirements(Only Python Codes .exe Main)
 
 - Python 3.13
 - [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) (see `requirements.txt`)
