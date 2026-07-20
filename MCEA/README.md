@@ -3,7 +3,7 @@
 MCEA is a desktop project generator for Paper/Purpur/Spigot Minecraft
 plugins. It does **not** compile plugins — it generates a complete,
 ready-to-open Mode Frame, so all you have to do is click
-**Open Project** in IntelliJ and start coding.
+**Open Project** in IntelliJ and start coding(or Other coding Programs).
 
 ## Requirements
 
